@@ -22,6 +22,43 @@ export function isFullGame(item: Playable): boolean {
 
 export const playables: Playable[] = [
   {
+    slug: 'container-pick',
+    title: 'Container Pick',
+    summary:
+      '3D shell-game playable for a role-play car game: three shipping containers show their cars, close, and shuffle; the player picks one and the doors swing open on a 3D car reveal, then a promo-code screen with tap-to-copy and a store CTA. Texts, cars, and timings are config-driven; separate portrait and landscape scenes; builds for AppLovin, Google, Facebook, Mintegral, Moloco, Snapchat, TikTok, Unity, Vungle, and more.',
+    mechanics: ['Shuffle and pick', '3D car reveal', 'Promo code copy', 'Portrait + landscape scenes'],
+    technology: ['Cocos Creator 3.8', 'TypeScript', 'HTML5', '3D'],
+    role: 'End-to-end implementation',
+    buildSizeMb: 4.29,
+    orientation: 'portrait',
+    dimension: '3d',
+  },
+  {
+    slug: 'forklift-rampage',
+    title: 'Forklift Rampage',
+    summary:
+      '3D arcade playable built in Unity and exported to HTML5 with Luna Playworks. Drive a forklift through a warehouse with a joystick, smash crates and chain-explode barrels for cash, and fill the RAGE bar. Two vehicle upgrades swap the weapon (rifle, machine gun, plasma blaster) while auto-fire holds off enemy waves. Tutorial hand, portrait and landscape layouts, and an endcard; draw calls cut from 257 to 26 with blob shadows.',
+    mechanics: ['Joystick driving', 'Destruction + chain explosions', 'Upgrades / economy', 'Enemy waves + auto-fire'],
+    technology: ['Unity', 'Luna Playworks', 'C#', 'HTML5', '3D'],
+    role: 'End-to-end implementation',
+    buildSizeMb: 4.0,
+    orientation: 'portrait',
+    dimension: '3d',
+  },
+  {
+    slug: 'scoopy',
+    title: 'Scoopy',
+    summary:
+      'A 3D game: dice interaction with a character in the scene, animation, UI scaling, and a staged endcard with packshot and store CTA.',
+    mechanics: ['3D scene', 'Dice interaction', 'Character animation', 'Endcard / packshot'],
+    technology: ['Cocos Creator 3.8', 'JavaScript', 'HTML5', '3D'],
+    role: 'End-to-end implementation',
+    buildSizeMb: 4.93,
+    orientation: 'portrait',
+    dimension: '3d',
+    featured: true,
+  },
+  {
     slug: 'ragdoll-arena',
     title: 'Ragdoll Arena',
     summary:
@@ -30,18 +67,6 @@ export const playables: Playable[] = [
     technology: ['Cocos Creator 3.8', 'TypeScript', 'Box2D', 'HTML5'],
     role: 'End-to-end implementation',
     buildSizeMb: 3.39,
-    orientation: 'portrait',
-    dimension: '2d',
-  },
-  {
-    slug: 'last-trick',
-    title: 'Last Trick',
-    summary:
-      'Trick-taking card playable: follow-suit rules, trump resolution, opponent seats, deal animation, and a round tutorial before the endcard.',
-    mechanics: ['Card play', 'Trick resolution', 'Opponent AI turns', 'Deal / hand UI'],
-    technology: ['Cocos Creator 3.8', 'TypeScript', 'HTML5'],
-    role: 'End-to-end implementation',
-    buildSizeMb: 4.74,
     orientation: 'portrait',
     dimension: '2d',
   },
@@ -68,19 +93,6 @@ export const playables: Playable[] = [
     buildSizeMb: 2.69,
     orientation: 'portrait',
     dimension: '2d',
-  },
-  {
-    slug: 'scoopy',
-    title: 'Scoopy',
-    summary:
-      'A 3D game: dice interaction with a character in the scene, animation, UI scaling, and a staged endcard with packshot and store CTA.',
-    mechanics: ['3D scene', 'Dice interaction', 'Character animation', 'Endcard / packshot'],
-    technology: ['Cocos Creator 3.8', 'JavaScript', 'HTML5', '3D'],
-    role: 'End-to-end implementation',
-    buildSizeMb: 4.93,
-    orientation: 'portrait',
-    dimension: '3d',
-    featured: true,
   },
   {
     slug: 'runner',
@@ -128,6 +140,18 @@ export const playables: Playable[] = [
     technology: ['PixiJS 8', 'GSAP', 'JavaScript', 'HTML5'],
     role: 'End-to-end implementation',
     buildSizeMb: 4.52,
+    orientation: 'portrait',
+    dimension: '2d',
+  },
+  {
+    slug: 'last-trick',
+    title: 'Last Trick',
+    summary:
+      'Trick-taking card playable: follow-suit rules, trump resolution, opponent seats, deal animation, and a round tutorial before the endcard.',
+    mechanics: ['Card play', 'Trick resolution', 'Opponent AI turns', 'Deal / hand UI'],
+    technology: ['Cocos Creator 3.8', 'TypeScript', 'HTML5'],
+    role: 'End-to-end implementation',
+    buildSizeMb: 4.74,
     orientation: 'portrait',
     dimension: '2d',
   },

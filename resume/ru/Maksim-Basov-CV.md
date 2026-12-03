@@ -1,5 +1,5 @@
 # Максим Басов
-Playable Ads Developer / Frontend-разработчик — HTML5, Cocos Creator, PixiJS, TypeScript
+Playable Ads Developer / Frontend-разработчик — HTML5, Cocos Creator, Unity, PixiJS, TypeScript
 Бангкок, Таиланд (UTC+7) · удалённо · готов работать по контракту (B2B)
 Почта: desertmax4@gmail.com
 Telegram: @SmokenSpanish · https://t.me/SmokenSpanish
@@ -12,7 +12,7 @@ GitHub: https://github.com/SmokenSpanish
 
 Разработчик с 5+ годами коммерческого опыта: 4 года продуктового фронтенда (React, Vue) и 14 месяцев HTML5 playable ads в Gan-rep (Кипр, удалённо).
 
-За 14 месяцев выпустил около 60 коммерческих playable — до 10 в месяц — на Cocos Creator и PixiJS (TypeScript/JavaScript), 2D и 3D. Веду playable целиком: перенос ключевой механики игры в рекламу, геймплей, физика, UI, анимация, ассеты, производительность и билды под рекламные сети. Варианты, рескины и локализации собираю из переиспользуемых конфигурируемых шаблонов. Рабочий черновик обычно собираю примерно за два дня.
+За 14 месяцев выпустил около 60 коммерческих playable — до 10 в месяц — на Cocos Creator, Unity (Luna Playworks) и PixiJS (TypeScript/JavaScript/C#), 2D и 3D. Веду playable целиком: перенос ключевой механики игры в рекламу, геймплей, физика, UI, анимация, ассеты, производительность и билды под рекламные сети. Варианты, рескины и локализации собираю из переиспользуемых конфигурируемых шаблонов. Рабочий черновик обычно собираю примерно за два дня.
 
 До playable — коммерческие веб-приложения на React и Vue: адаптивный UI, клиентская логика, REST API, рефакторинг и поддержка.
 
@@ -24,7 +24,7 @@ AI — часть ежедневного рабочего процесса: AI-a
 
 **Рекламные сети:** AppLovin, Google, Mintegral, TikTok, Moloco, Facebook, Unity, ironSource
 
-**Движки и фреймворки:** Cocos Creator 3.8 и PixiJS 8 + GSAP (коммерческие playable), Godot / GDScript (личные проекты)
+**Движки и фреймворки:** Cocos Creator 3.8, Unity + Luna Playworks (C#) и PixiJS 8 + GSAP (коммерческие playable), Godot / GDScript (личные проекты)
 
 **Frontend:** JavaScript, TypeScript, React, Vue, HTML, CSS/SCSS
 
@@ -46,6 +46,7 @@ AI — часть ежедневного рабочего процесса: AI-a
 
 - Выпустил около 60 коммерческих HTML5 playable ads за 14 месяцев (до 10 в месяц), самостоятельно — от брифа до билда под рекламную сеть.
 - Делал 2D- и 3D-геймплей на Cocos Creator 3.8 (TypeScript) и PixiJS 8 с GSAP: карточные и слот-механики, crash-игры и башни, hidden object, доски-головоломки, ragdoll-физику, раннеры.
+- Сделал 3D-аркадный playable на Unity (C#) с экспортом в HTML5 через Luna Playworks: код под ограничения Luna, раскладки под портрет и ландшафт, вызовы отрисовки сокращены с 257 до 26.
 - Собирал однофайловые билды под AppLovin, Google, Mintegral, TikTok, Moloco, Facebook, Unity и ironSource с учётом ограничений по размеру и API каждой сети.
 - Выпускал варианты на один клик, два клика и полную версию, рескины и локализации из одной кодовой базы через конфигурируемые шаблоны.
 - Адаптировал playable под множество языков, преимущественно для европейских рынков: перевод текстов, вёрстка под длину строк каждого языка, валюта по гео.

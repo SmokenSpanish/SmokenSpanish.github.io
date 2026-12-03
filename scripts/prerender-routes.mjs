@@ -66,7 +66,7 @@ write(
   'resume',
   withMeta(template, {
     title: 'Resume — Maksim Basov',
-    description: 'Playable Ads Developer: ~60 HTML5 playables in Cocos Creator and PixiJS, 4 years of React / Vue frontend.',
+    description: 'Playable Ads Developer: ~60 HTML5 playables in Cocos Creator, Unity and PixiJS, 4 years of React / Vue frontend.',
     url: `${siteUrl}/resume`,
   }),
 );

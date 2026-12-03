@@ -1,5 +1,5 @@
 # Maksim Basov
-Playable Ads Developer / Frontend Developer — HTML5, Cocos Creator, PixiJS, TypeScript
+Playable Ads Developer / Frontend Developer — HTML5, Cocos Creator, Unity, PixiJS, TypeScript
 Bangkok, Thailand (UTC+7) · Remote · Open to B2B contract
 Email: desertmax4@gmail.com
 Telegram: @SmokenSpanish · https://t.me/SmokenSpanish
@@ -12,7 +12,7 @@ GitHub: https://github.com/SmokenSpanish
 
 Developer with 5+ years of commercial experience: 4 years of product frontend (React, Vue) and 14 months of HTML5 playable ads at Gan-rep (Cyprus, remote).
 
-Shipped around 60 commercial playables in 14 months — up to 10 a month — in Cocos Creator and PixiJS (TypeScript/JavaScript), 2D and 3D. I own a playable end to end: turning a game's core mechanic into an ad, gameplay, physics, UI, animation, assets, performance, and network-ready builds. Variants, reskins, and localizations come from reusable config-driven templates. A working draft usually takes about two days.
+Shipped around 60 commercial playables in 14 months — up to 10 a month — in Cocos Creator, Unity (Luna Playworks) and PixiJS (TypeScript/JavaScript/C#), 2D and 3D. I own a playable end to end: turning a game's core mechanic into an ad, gameplay, physics, UI, animation, assets, performance, and network-ready builds. Variants, reskins, and localizations come from reusable config-driven templates. A working draft usually takes about two days.
 
 Before playables: production web applications in React and Vue — responsive UI, client logic, REST APIs, refactoring, and support.
 
@@ -24,7 +24,7 @@ AI is part of my daily production workflow: AI-assisted development with Claude 
 
 **Ad networks:** AppLovin, Google, Mintegral, TikTok, Moloco, Facebook, Unity, ironSource
 
-**Engines and frameworks:** Cocos Creator 3.8 and PixiJS 8 + GSAP (commercial playables), Godot / GDScript (personal projects)
+**Engines and frameworks:** Cocos Creator 3.8, Unity + Luna Playworks (C#), and PixiJS 8 + GSAP (commercial playables), Godot / GDScript (personal projects)
 
 **Frontend:** JavaScript, TypeScript, React, Vue, HTML, CSS/SCSS
 
@@ -46,6 +46,7 @@ September 2025 – Present (14 months)
 
 - Shipped around 60 commercial HTML5 playable ads in 14 months (up to 10 a month), working independently from brief to network-ready build.
 - Built 2D and 3D gameplay in Cocos Creator 3.8 (TypeScript) and PixiJS 8 with GSAP: card and slot mechanics, crash and stacking games, hidden-object scenes, deduction boards, ragdoll physics, runners.
+- Built a 3D arcade playable in Unity (C#) and exported it to HTML5 with Luna Playworks: Luna-compatible code, portrait and landscape layouts, and draw calls cut from 257 to 26.
 - Delivered single-file packed builds for AppLovin, Google, Mintegral, TikTok, Moloco, Facebook, Unity, and ironSource within the size and API requirements of each network.
 - Produced one-tap, two-tap, and full variants, reskins, and localized versions from a single codebase through config-driven templates.
 - Adapted playables into many languages, mainly for European markets: localized copy, text that fits every language, and currency per geo.
